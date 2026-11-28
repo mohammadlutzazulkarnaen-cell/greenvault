@@ -1,0 +1,32 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "greenvault",
+  "main": "worker/index.js",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "greenvault",
+      "database_id": "00000000-0000-4000-8000-000000000000"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "FILES",
+      "bucket_name": "greenvault-media"
+    }
+  ],
+  "vars": {
+    "STORAGE_QUOTA_BYTES": "5368709120",
+    "MAX_UPLOAD_BYTES": "26214400",
+    "MAX_VIDEO_UPLOAD_BYTES": "104857600"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
