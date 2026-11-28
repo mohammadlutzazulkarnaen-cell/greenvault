@@ -1,0 +1,16 @@
+{
+  "entrypoint": "worker/index.js",
+  "compatibilityDate": "2025-09-01",
+  "modules": [
+    { "name": "worker/index.js", "type": "esm", "path": "./worker/index.js" },
+    { "name": "worker/db.js", "type": "esm", "path": "./worker/db.js" },
+    { "name": "worker/auth.js", "type": "esm", "path": "./worker/auth.js" },
+    { "name": "worker/http.js", "type": "esm", "path": "./worker/http.js" },
+    { "name": "worker/photos.js", "type": "esm", "path": "./worker/photos.js" },
+    { "name": "worker/albums.js", "type": "esm", "path": "./worker/albums.js" },
+    { "name": "worker/storage.js", "type": "esm", "path": "./worker/storage.js" },
+    { "name": "worker/videos.js", "type": "esm", "path": "./worker/videos.js" }
+  ],
+  "assetsDirectory": "./dist",
+  "spa": true
+}

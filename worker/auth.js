@@ -3,7 +3,8 @@ import { newId, nowIso } from './http.js';
 const encoder = new TextEncoder();
 const COOKIE_NAME = 'gv_session';
 const SESSION_TTL_MS = 1000 * 60 * 60 * 24 * 7;
-const PBKDF2_ITERATIONS = 210000;
+// Cloudflare Workers WebCrypto rejects PBKDF2 iteration counts above 100000.
+const PBKDF2_ITERATIONS = 100000;
 
 function toBase64(buffer) {
   const bytes = new Uint8Array(buffer);
